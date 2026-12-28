@@ -73,7 +73,7 @@
         </div>
     </div>
 
-    <button id="scrollTopBtn" style="display:none; position:fixed; bottom:20px; right:20px; background:gold; color:#000; border:none; padding:12px 16px; border-radius:50%; cursor:pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.5); z-index: 999; transition: 0.3s;"><i class="fas fa-arrow-up"></i></button>
+    
 </footer>
 
 <script>
