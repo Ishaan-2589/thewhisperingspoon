@@ -121,3 +121,14 @@ The project focuses on combining functional web development with a consistent vi
 ---
 
 **The Whispering Spoon** — An elegant digital dining experience.
+
+
+## InfinityFree deployment
+
+1. Upload the repository contents into `htdocs`, keeping the folder structure. The root `index.php` redirects to the public homepage.
+2. In InfinityFree phpMyAdmin, select the existing project database and import `sql/infinityfree_migration.sql`. This is an additive migration: it keeps existing users, menu items, orders and bookings, and adds the columns/tables used by checkout, profile settings and reviews.
+3. In File Manager, copy `includes/db.local.example.php` to `includes/db.local.php`. Edit the copied file with the MySQL host, username, password and database name from the InfinityFree MySQL Databases page. Do not upload real credentials to GitHub.
+4. Ensure `includes/db.local.php` is not committed. The repository's `.gitignore` excludes it.
+5. Open the site and test registration/login, menu images, add-to-cart, quantity changes, checkout, receipt, table booking, reviews, and the admin pages.
+
+The root asset rewrite in `.htaccess` serves files from `public/assets` at `/assets`, allowing existing page styles and image URLs to work on the root-hosted domain.
