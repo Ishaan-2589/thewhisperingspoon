@@ -44,7 +44,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
               $_SESSION["user_id"] = mysqli_insert_id($conn);
               $_SESSION["user_name"] = $name;
 
-              header("Location: /TheWhisperingSpoon/public/index.php");
+              header("Location: /public/index.php");
               exit;
           }
            else {
