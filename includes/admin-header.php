@@ -4,7 +4,7 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 // Double-check admin status just in case
 if (!isset($_SESSION['is_admin']) || $_SESSION['is_admin'] !== true) {
-    header("Location: /TheWhisperingSpoon/admin/login.php");
+    header("Location: /admin/login.php");
     exit;
 }
 ?>
@@ -84,19 +84,19 @@ if (!isset($_SESSION['is_admin']) || $_SESSION['is_admin'] !== true) {
 <body>
 
 <header class="admin-navbar">
-    <a href="/TheWhisperingSpoon/admin/dashboard.php" class="admin-navbar-brand">
+    <a href="/admin/dashboard.php" class="admin-navbar-brand">
         <i class="fas fa-crown"></i> Admin Central
     </a>
     
     <nav class="admin-nav-links">
-        <a href="/TheWhisperingSpoon/admin/dashboard.php"><i class="fas fa-chart-line"></i> Dashboard</a>
-        <a href="/TheWhisperingSpoon/admin/analytics.php" style="color: #00c3ff;"><i class="fas fa-chart-pie"></i> Analytics< a>
-        <a href="/TheWhisperingSpoon/admin/orders.php"><i class="fas fa-receipt"></i> Orders</a>
-        <a href="/TheWhisperingSpoon/admin/live-kitchen.php"><i class="fas fa-tv"></i> Kitchen</a>
-        <a href="/TheWhisperingSpoon/admin/menu.php"><i class="fas fa-utensils"></i> Menu</a>
-        <a href="/TheWhisperingSpoon/admin/users.php"><i class="fas fa-users"></i> Customers</a>
-        <a href="/TheWhisperingSpoon/admin/bookings.php"><i class="fas fa-chair"></i> Bookings</a>
+        <a href="/admin/dashboard.php"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="/admin/analytics.php" style="color: #00c3ff;"><i class="fas fa-chart-pie"></i> Analytics</a>
+        <a href="/admin/orders.php"><i class="fas fa-receipt"></i> Orders</a>
+        <a href="/admin/live-kitchen.php"><i class="fas fa-tv"></i> Kitchen</a>
+        <a href="/admin/menu.php"><i class="fas fa-utensils"></i> Menu</a>
+        <a href="/admin/users.php"><i class="fas fa-users"></i> Customers</a>
+        <a href="/admin/bookings.php"><i class="fas fa-chair"></i> Bookings</a>
         
-        <a href="/TheWhisperingSpoon/admin/logout.php" class="btn-admin-logout"><i class="fas fa-sign-out-alt"></i> Exit</a>
+        <a href="/admin/logout.php" class="btn-admin-logout"><i class="fas fa-sign-out-alt"></i> Exit</a>
     </nav>
 </header>
