@@ -25,21 +25,21 @@ $cartCount = !empty($_SESSION['cart']) ? array_sum($_SESSION['cart']) : 0;
   <h1 class="logo-font">The Whispering Spoon</h1>
 
   <nav>
-    <a href="/TheWhisperingSpoon/public/index.php">Home</a>
-    <a href="/TheWhisperingSpoon/public/menu.php">Menu</a>
-    <a href="/TheWhisperingSpoon/user/book-table.php"><i class="fas fa-chair"></i> Book Table</a>
+    <a href="/public/index.php">Home</a>
+    <a href="/public/menu.php">Menu</a>
+    <a href="/user/book-table.php"><i class="fas fa-chair"></i> Book Table</a>
     
-    <a href="/TheWhisperingSpoon/user/cart.php">
+    <a href="/user/cart.php">
       🛒 Cart (<span id="cart-counter"><?php echo $cartCount; ?></span>)
     </a>
     
     <?php if (isset($_SESSION["user_id"])): ?>
-      <a href="/TheWhisperingSpoon/user/profile.php">
+      <a href="/user/profile.php">
         <i class="fas fa-user-circle" style="margin-right: 5px;"></i> Profile
       </a>
       <?php else: ?>
-      <a href="/TheWhisperingSpoon/auth/login.php">Login</a>
-      <a href="/TheWhisperingSpoon/auth/register.php">Register</a>
+      <a href="/auth/login.php">Login</a>
+      <a href="/auth/register.php">Register</a>
     <?php endif; ?>
   </nav>
 </header>
