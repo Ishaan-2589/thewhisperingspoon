@@ -61,6 +61,7 @@ function closeLightbox() {
 const scrollTopBtn = document.getElementById("scrollTopBtn");
 
 window.onscroll = () => {
+  if (!scrollTopBtn) return;
   scrollTopBtn.style.display =
     document.body.scrollTop > 100 || document.documentElement.scrollTop > 100
       ? "block"
@@ -76,7 +77,7 @@ document.querySelectorAll(".add-cart-btn").forEach(btn => {
 
     const id = this.dataset.id;
 
-    fetch("/TheWhisperingSpoon/user/add-to-cart.php", {
+    fetch("/user/add-to-cart.php", {
       method: "POST",
       headers: {
         "Content-Type": "application/x-www-form-urlencoded"
