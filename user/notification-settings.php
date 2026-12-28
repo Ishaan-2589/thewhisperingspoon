@@ -3,7 +3,7 @@ session_start();
 require_once "../includes/db.php";
 
 if (!isset($_SESSION['user_id'])) {
-    header('Location: /TheWhisperingSpoon/auth/login.php');
+    header('Location: /auth/login.php');
     exit;
 }
 
@@ -85,7 +85,7 @@ include '../includes/header.php';
         </div>
 
         <button type="submit" class="btn">Save Settings</button>
-        <a href="/TheWhisperingSpoon/user/profile.php" class="btn btn-secondary" style="margin-left: 12px;">Back</a>
+        <a href="/user/profile.php" class="btn btn-secondary" style="margin-left: 12px;">Back</a>
     </form>
 </main>
 
