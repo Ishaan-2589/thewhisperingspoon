@@ -7,6 +7,6 @@ if (isset($_SESSION['cart'])) {
 }
 
 // Redirect back to the cart page
-header("Location: /TheWhisperingSpoon/user/cart.php");
+header("Location: /user/cart.php");
 exit;
 ?>
