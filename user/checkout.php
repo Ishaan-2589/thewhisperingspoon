@@ -32,9 +32,9 @@ if ($storeStatus === 'closed') {
 }
 
 // Handle Form Submission
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    
-    $paymentMethod = $_POST['payment_method'];
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $storeStatus !== 'closed') {
+
+    $paymentMethod = (($_POST['payment_method'] ?? 'cod') === 'online') ? 'online' : 'cod';
     $paymentId = isset($_POST['payment_id']) ? $_POST['payment_id'] : 'COD';
     $specialRequests = trim($_POST['special_requests'] ?? ''); 
 
@@ -140,7 +140,7 @@ include "../includes/header.php";
                 <textarea name="special_requests" id="special_requests" rows="3" placeholder="Any specific dietary restrictions or cooking instructions?"></textarea>
             </div>
             
-            <button type="submit" class="btn-place-order" id="submit-btn">Place Order Now</button><?php if ($storeStatus === 'open'): ?>
+            <?php if ($storeStatus === 'open'): ?>
                 <button type="submit" class="btn-place-order" id="submit-btn">Place Order Now</button>
             <?php else: ?>
                 <button type="button" class="btn-place-order" style="background: #444; color: #888; cursor: not-allowed;" disabled>Kitchen is Closed</button>
