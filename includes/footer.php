@@ -55,11 +55,11 @@
         <div class="footer-brand">The Whispering Spoon</div>
         
         <div class="footer-links">
-            <a href="/TheWhisperingSpoon/public/index.php">Home</a>
-            <a href="/TheWhisperingSpoon/public/menu.php">Menu</a>
-            <a href="/TheWhisperingSpoon/public/about.php">About Us</a>
-            <a href="/TheWhisperingSpoon/public/contact.php">Contact</a>
-            <a href="/TheWhisperingSpoon/public/legal.php">Privacy & Terms</a>
+            <a href="/public/index.php">Home</a>
+            <a href="/public/menu.php">Menu</a>
+            <a href="/public/about.php">About Us</a>
+            <a href="/public/contact.php">Contact</a>
+            <a href="/public/legal.php">Privacy & Terms</a>
         </div>
 
         <div class="footer-socials">
