@@ -4,7 +4,7 @@ require_once "../includes/db.php";
 
 // If user already logged in, redirect
 if (isset($_SESSION["user_id"])) {
-    header("Location: /TheWhisperingSpoon/public/index.php");
+    header("Location: /public/index.php");
     exit;
 }
 
@@ -36,7 +36,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 $_SESSION["user_id"]   = $user["id"];
                 $_SESSION["user_name"] = $user["name"];
 
-                header("Location: /TheWhisperingSpoon/public/index.php");
+                header("Location: /public/index.php");
                 exit;
 
             } else {
